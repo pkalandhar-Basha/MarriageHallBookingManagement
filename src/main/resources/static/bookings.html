@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VIVAHA | Reservation desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="desk-page">
+<header class="desk-header"><a class="wordmark" href="/"><span class="brand-seal">V</span><span>VIVAHA</span></a><a class="back-home" href="/">← Back to homepage</a></header>
+<main class="desk-container">
+  <div class="desk-heading"><div><div class="eyebrow"><span></span> RESERVATION DESK</div><h1>Hall bookings</h1><p>Create, update, cancel or remove a reservation.</p></div><a class="gold-button compact" href="#bookingForm">＋ New booking</a></div>
+  <div id="alertBox" class="alert d-none" role="alert"></div>
+  <section class="stats-grid">
+    <article class="stat-card"><span>Total bookings</span><strong id="totalBookings">0</strong></article>
+    <article class="stat-card"><span>Confirmed</span><strong id="confirmedBookings">0</strong></article>
+    <article class="stat-card"><span>Pending</span><strong id="pendingBookings">0</strong></article>
+  </section>
+  <section class="desk-card filter-card">
+    <div class="card-heading"><h2>Find bookings</h2><button id="allBtn" class="text-button" type="button">Clear filters</button></div>
+    <div class="filter-grid">
+      <div class="desk-field"><label for="startDate">From date</label><input id="startDate" type="date" class="form-control"></div>
+      <div class="desk-field"><label for="endDate">To date</label><input id="endDate" type="date" class="form-control"></div>
+      <button id="dateReportBtn" class="outline-button" type="button">Date report</button>
+      <div class="desk-field"><label for="minCapacity">Min capacity</label><input id="minCapacity" type="number" min="51" value="51" class="form-control"></div>
+      <button id="capacityReportBtn" class="outline-button" type="button">Capacity</button>
+      <div class="desk-field"><label for="statusFilter">Booking status</label><select id="statusFilter" class="form-select"><option value="">All statuses</option><option value="CONFIRMED">Confirmed</option><option value="PENDING">Pending</option><option value="CANCELLED">Cancelled</option></select></div>
+      <button id="statusReportBtn" class="outline-button" type="button">Status report</button>
+    </div>
+  </section>
+  <section class="desk-card table-card">
+    <div class="card-heading"><div><h2>All reservations</h2><p id="recordCount">0 records</p></div><div class="table-search"><span>⌕</span><input id="searchInput" placeholder="Search customer or hall…" aria-label="Search reservations"></div></div>
+    <div class="table-responsive"><table class="table align-middle mb-0 booking-table"><thead><tr><th>ID</th><th>CUSTOMER</th><th>HALL</th><th>EVENT DATE</th><th>CAPACITY</th><th>RENT</th><th>STATUS</th><th>ACTIONS</th></tr></thead><tbody id="bookingRows"><tr><td colspan="8" class="text-center py-4 text-muted">Loading bookings…</td></tr></tbody></table></div>
+  </section>
+  <section class="desk-card booking-editor" id="bookingForm">
+    <div class="card-heading"><div><div class="eyebrow">RESERVATION DETAILS</div><h2 id="formHeading">Create a new booking</h2><p>Enter the event details below to reserve a venue.</p></div><span class="required-note">* Required fields</span></div>
+    <form id="bookingFormElement" class="editor-grid">
+      <input type="hidden" id="bookingId">
+      <div class="desk-field"><label for="customerName">Customer / contact name *</label><input id="customerName" maxlength="100" class="form-control" placeholder="Full name" required></div>
+      <div class="desk-field"><label for="hallName">Marriage hall name *</label><input id="hallName" maxlength="100" class="form-control" placeholder="Enter hall name" required></div>
+      <div class="desk-field"><label for="eventDate">Event date *</label><input id="eventDate" type="date" class="form-control" required></div>
+      <div class="desk-field"><label for="hallCapacity">Hall capacity *</label><input id="hallCapacity" type="number" min="51" class="form-control" placeholder="Minimum 51" required></div>
+      <div class="desk-field"><label for="rentAmount">Hall rent (₹) *</label><input id="rentAmount" type="number" min="0.01" step="0.01" class="form-control" placeholder="Enter amount" required></div>
+      <div class="desk-field"><label for="bookingStatus">Booking status *</label><select id="bookingStatus" class="form-select" required><option value="PENDING">Pending</option><option value="CONFIRMED">Confirmed</option><option value="CANCELLED">Cancelled</option></select></div>
+      <div class="editor-actions"><button class="gold-button compact" type="submit">Save booking <span>→</span></button><button id="resetBtn" class="text-button" type="button">Clear form</button></div>
+    </form>
+  </section>
+  <footer class="desk-footer"><span>VIVAHA · RESERVATION DESK</span><a href="/">Return to homepage ↑</a></footer>
+</main>
+<script src="/js/app.js"></script>
+</body></html>
