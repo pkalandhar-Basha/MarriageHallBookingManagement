@@ -81,9 +81,10 @@ Hibernate `ddl-auto=update` keeps the entity schema synchronized at startup. The
 
 HOME
 <img width="1903" height="879" alt="Screenshot 2026-12-12 092255" src="https://github.com/user-attachments/assets/c48d58fb-c63b-4628-810b-4ea35fca73a8" />
-BOOKING MANAER
-<img width="1902" height="730" alt="Screenshot 2026-12-12 092320" src="https://github.com/user-attachments/assets/5c908479-b0a1-4fd1-b73e-2075db434c73" />
 
 FING BOOKING
+<img width="1902" height="730" alt="Screenshot 2026-12-12 092320" src="https://github.com/user-attachments/assets/5c908479-b0a1-4fd1-b73e-2075db434c73" />
+
+BOOKING MANAGER
 <img width="1214" height="509" alt="Screenshot 2026-12-12 092350" src="https://github.com/user-attachments/assets/6931f33e-8cb2-4b83-b74c-c559fbb14e4e" />
 
