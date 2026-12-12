@@ -78,6 +78,7 @@ Base URL: `/api/v1/hall-bookings`
 - `database`: SQL database/table creation script
 
 Hibernate `ddl-auto=update` keeps the entity schema synchronized at startup. The supplied SQL script is also provided for database setup and inspection.
+
 HOME
 <img width="1903" height="879" alt="Screenshot 2026-12-12 092255" src="https://github.com/user-attachments/assets/c48d58fb-c63b-4628-810b-4ea35fca73a8" />
 BOOKING MANAER
